@@ -1,0 +1,52 @@
+# Xitorque Solutions
+
+> Apps, websites & online stores that grow your business from Sukkur, Pakistan. Founded by Muhammad Afaque. Clients worldwide; we work in English and Urdu.
+
+Xitorque Solutions is a small software team. It builds business apps, websites, online stores and AI tools, runs a Daraz store, and its games division is Xitorque Studio.
+
+## Platforms (live)
+- [ISP Suite](https://xitorque.com/products.html): Run an internet service business from your phone
+  - ISP Manager (For providers): The control room: customers, staff, packages, billing and the full accounts of the business.
+  - ISP Staff (For staff): The team’s daily tool for the work the provider assigns to them.
+  - My Internet (For customers): Customers see their package and pay their bill. Payment switches their connection on automatically.
+- [Tijarat](https://xitorque.com/products.html): Put any shop online, with its accounts in order
+  - Tijarat Seller Center (For shop owners): Accounts, stock and khata in one place, plus a switch to take the shop live.
+  - Tijarat Bazaar (For customers): Browse shops in your area, check their timings, then message or order directly.
+  - Tijarat Staff (For staff): Shop owners manage their staff and what each person handles.
+
+## Other products and games
+- [AI Listing Tool](https://xitorque.com/products.html): A full product listing from one photo
+- [Super Calculator](https://xitorque.com/products.html): One calculator for maths and physics
+- [Nexus Chat](https://xitorque.com/products.html): Realtime chat with invite links
+- [XiTorque Sweets](https://xitorque.com/products.html): Shop website with advance booking
+- [Orbit Wings](https://xitorque.com/studio.html): Fast arcade game for the browser
+- [Word War](https://xitorque.com/studio.html): Wordle-style duel for two players
+
+## Services (custom quote for every project)
+- Websites & landing pages: Fast, mobile-first websites for shops, brands and personal portfolios.
+- Custom apps & PWAs: Installable business tools that run on any phone or PC, even offline.
+- Shopify themes & stores: Store setup, theme customisation and our own general-purpose Shopify theme.
+- Daraz store management: We list, optimise and run your Daraz store so you can focus on sourcing and selling.
+- AI automation & assistants: Put AI to work: automations, chat assistants and smart tools for repetitive jobs.
+- Game development: Branded browser and Android games, built by Xitorque Studio.
+- Product ads & AI videos: Scroll-stopping product pictures, ad videos and AI cartoon content.
+- Excel, Word & documents: Spreadsheets, documents and presentations that look sharp and work properly.
+
+## Pages
+- [Home](https://xitorque.com/)
+- [Services](https://xitorque.com/services.html)
+- [Products](https://xitorque.com/products.html)
+- [Studio](https://xitorque.com/studio.html)
+- [Store](https://xitorque.com/store.html)
+- [About](https://xitorque.com/about.html)
+- [Contact](https://xitorque.com/contact.html)
+
+## Contact
+- WhatsApp: https://wa.me/923402075073
+- Email: mashoriafaq3822@gmail.com
+- Fiverr: https://www.fiverr.com/m_affaque
+- Upwork: https://www.upwork.com/freelancers/~017cead6b401860c2a
+- Guru: https://www.guru.com/freelancers/afaque-m
+- GitHub: https://github.com/nothing3822
+- Gumroad: https://mashoria6.gumroad.com/l/bmqaqy
+- Daraz store: https://www.daraz.pk/shop/txiz3khv
