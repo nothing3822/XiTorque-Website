@@ -2,17 +2,19 @@
 
 > Apps, websites & online stores that grow your business from Sukkur, Pakistan. Founded by Muhammad Afaque. Clients worldwide; we work in English and Urdu.
 
-Xitorque Solutions is a small software team. It builds business apps, websites, online stores and AI tools, runs a Daraz store, and its games division is Xitorque Studio.
+Xitorque Solutions is a founder-led software studio. It builds business apps, websites, online stores and AI tools, and its games division is Xitorque Studio.
 
 ## Platforms (live)
 - [ISP Suite](https://xitorque.com/products.html): Run an internet service business from your phone
   - ISP Manager (For providers): The control room: customers, staff, packages, billing and the full accounts of the business.
-  - ISP Staff (For staff): The team’s daily tool for the work the provider assigns to them.
-  - My Internet (For customers): Customers see their package and pay their bill. Payment switches their connection on automatically.
-- [Tijarat](https://xitorque.com/products.html): Put any shop online, with its accounts in order
-  - Tijarat Seller Center (For shop owners): Accounts, stock and khata in one place, plus a switch to take the shop live.
-  - Tijarat Bazaar (For customers): Browse shops in your area, check their timings, then message or order directly.
-  - Tijarat Staff (For staff): Shop owners manage their staff and what each person handles.
+  - ISP Staff (For staff): Field staff record payments with receipts, see only their own complaints and area, and keep working offline.
+  - My Internet (For customers): Customers see their package, expiry and balance, pay by JazzCash or Easypaisa, and raise complaints.
+  - ISP Admin (For companies & dealers): The company's view of every ISP on its network: rates, wallet, credit limits and monthly accounts.
+- [Digital Tijarat](https://xitorque.com/products.html): Put any shop online, with its accounts in order
+  - Digital Tijarat (For shop owners): Accounts, stock and khata in one place, plus a switch to take the shop live.
+  - Digital Bazar (For customers): Browse shops in your area, check their timings, then message or order directly.
+  - Digital Staff (For staff): Shop owners manage their staff and what each person handles.
+  - Digital Rider (For delivery riders): Riders see their deliveries and complete them from the phone.
 
 ## Other products and games
 - [AI Listing Tool](https://xitorque.com/products.html): A full product listing from one photo
@@ -25,8 +27,7 @@ Xitorque Solutions is a small software team. It builds business apps, websites, 
 ## Services (custom quote for every project)
 - Websites & landing pages: Fast, mobile-first websites for shops, brands and personal portfolios.
 - Custom apps & PWAs: Installable business tools that run on any phone or PC, even offline.
-- Shopify themes & stores: Store setup, theme customisation and our own general-purpose Shopify theme.
-- Daraz store management: We list, optimise and run your Daraz store so you can focus on sourcing and selling.
+- Shopify themes & stores: Store setup, theme customisation and my own general-purpose Shopify theme.
 - AI automation & assistants: Put AI to work: automations, chat assistants and smart tools for repetitive jobs.
 - Game development: Branded browser and Android games, built by Xitorque Studio.
 - Product ads & AI videos: Scroll-stopping product pictures, ad videos and AI cartoon content.
@@ -37,8 +38,8 @@ Xitorque Solutions is a small software team. It builds business apps, websites, 
 - [Services](https://xitorque.com/services.html)
 - [Products](https://xitorque.com/products.html)
 - [Studio](https://xitorque.com/studio.html)
-- [Store](https://xitorque.com/store.html)
 - [About](https://xitorque.com/about.html)
+- [Careers](https://xitorque.com/careers.html)
 - [Contact](https://xitorque.com/contact.html)
 
 ## Contact
@@ -49,4 +50,3 @@ Xitorque Solutions is a small software team. It builds business apps, websites, 
 - Guru: https://www.guru.com/freelancers/afaque-m
 - GitHub: https://github.com/nothing3822
 - Gumroad: https://mashoria6.gumroad.com/l/bmqaqy
-- Daraz store: https://www.daraz.pk/shop/txiz3khv
