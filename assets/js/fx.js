@@ -4,6 +4,24 @@
   var doc = document;
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+
+  /* kinetic headline: words rise in one by one */
+  [].forEach.call(doc.querySelectorAll('.split-in'), function (h) {
+    var i = 0, out = [];
+    [].slice.call(h.childNodes).forEach(function (n) {
+      if (n.nodeType === 3) {
+        n.textContent.split(/(\s+)/).forEach(function (part) {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { out.push(doc.createTextNode(' ')); return; }
+          var s = doc.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = part; out.push(s);
+        });
+      } else if (n.nodeType === 1) {
+        var w = doc.createElement('span'); w.className = 'w'; w.style.setProperty('--i', i++); w.appendChild(n); out.push(w);
+      }
+    });
+    h.textContent = ''; out.forEach(function (n) { h.appendChild(n); });
+  });
+
   /* scroll progress */
   var bar = doc.createElement('div'); bar.className = 'progress'; bar.setAttribute('aria-hidden', 'true'); doc.body.appendChild(bar);
   var tick = false;

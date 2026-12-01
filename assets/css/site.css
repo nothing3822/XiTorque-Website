@@ -343,3 +343,30 @@ body{background-image:radial-gradient(70% 40% at 15% -5%,rgba(124,58,237,.16),tr
 .founder--sm img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--p2)}
 
 @media(prefers-reduced-motion:reduce){.scan,.marquee__track,.grad-text,.eyebrow .dot,.clip::after{animation:none}.progress{display:none}}
+
+/* ===== typography + HUD details ===== */
+@font-face{font-family:"XT Display";src:url(../fonts/display.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"XT Body";src:url(../fonts/body.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"XT Mono";src:url(../fonts/mono.woff2) format("woff2");font-weight:600;font-display:swap}
+body{font-family:"XT Body",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3,.brand,.stat b{font-family:"XT Display","XT Body",system-ui,sans-serif}
+.kicker,.eyebrow,.marquee span,.suite__for,.badge,.mono{font-family:"XT Mono",ui-monospace,Menlo,monospace}
+.kicker{letter-spacing:.2em}
+.hero--video h1{font-weight:700;letter-spacing:-.04em;line-height:1.02}
+.rotor{display:flex;gap:.5ch;align-items:baseline;font:600 clamp(1.05rem,2.2vw,1.5rem)/1.2 "XT Mono",ui-monospace,monospace;color:var(--cy);margin:4px 0 18px;letter-spacing:.04em}
+.rotor__w{display:inline-grid;height:1.25em;overflow:hidden;color:#fff;text-shadow:0 0 18px rgba(34,211,238,.8)}
+.rotor__w b{grid-area:1/1;font-weight:600;animation:rot 8s infinite;opacity:0;transform:translateY(100%)}
+.rotor__w b::after{content:"_";animation:blink 1s steps(1) infinite;color:var(--cy)}
+.rotor__w b:nth-child(2){animation-delay:2s}.rotor__w b:nth-child(3){animation-delay:4s}.rotor__w b:nth-child(4){animation-delay:6s}
+@keyframes rot{0%{opacity:0;transform:translateY(100%)}4%,22%{opacity:1;transform:none}26%,100%{opacity:0;transform:translateY(-100%)}}
+@keyframes blink{50%{opacity:0}}
+.split-in .w{display:inline-block;opacity:0;transform:translateY(.5em) rotateX(40deg);filter:blur(8px);animation:wi .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*70ms + 150ms)}
+@keyframes wi{to{opacity:1;transform:none;filter:none}}
+.hud-corner{position:absolute;width:64px;height:64px;pointer-events:none;border:2px solid rgba(34,211,238,.7);opacity:.8}
+.hud-corner--tl{left:18px;top:18px;border-right:0;border-bottom:0}
+.hud-corner--br{right:18px;bottom:18px;border-left:0;border-top:0}
+.card,.suite,.panel,.stat{position:relative}
+.card::after,.stat::after{content:"";position:absolute;right:10px;top:10px;width:14px;height:14px;border-top:2px solid rgba(34,211,238,.6);border-right:2px solid rgba(34,211,238,.6);border-radius:0 4px 0 0;opacity:.7;pointer-events:none}
+.section h2{background:linear-gradient(180deg,var(--text),color-mix(in srgb,var(--text) 70%,var(--p2)));-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-theme="light"] .hero--video h1{color:#fff}
+@media(prefers-reduced-motion:reduce){.split-in .w{animation:none;opacity:1;transform:none;filter:none}.rotor__w b{animation:none}.rotor__w b:first-child{opacity:1;transform:none}}

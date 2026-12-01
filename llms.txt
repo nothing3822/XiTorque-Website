@@ -1,8 +1,8 @@
 # Xitorque Solutions
 
-> Apps, websites & online stores that grow your business from Sukkur, Pakistan. Founded by Muhammad Afaque. Clients worldwide; we work in English and Urdu.
+> Apps, websites & AI automation for growing businesses from Sukkur, Pakistan. Founded by Muhammad Afaque. Clients worldwide; we work in English and Urdu.
 
-Xitorque Solutions is a founder-led software studio. It builds business apps, websites, online stores and AI tools, and its games division is Xitorque Studio.
+Xitorque Solutions is a founder-led software business. It builds business apps, websites, online store setups and AI automation.
 
 ## Platforms (live)
 - [ISP Suite](https://xitorque.com/products.html): Run an internet service business from your phone
@@ -16,28 +16,23 @@ Xitorque Solutions is a founder-led software studio. It builds business apps, we
   - Digital Staff (For staff): Shop owners manage their staff and what each person handles.
   - Digital Rider (For delivery riders): Riders see their deliveries and complete them from the phone.
 
-## Other products and games
+## Other products
 - [AI Listing Tool](https://xitorque.com/products.html): A full product listing from one photo
 - [Super Calculator](https://xitorque.com/products.html): One calculator for maths and physics
 - [Nexus Chat](https://xitorque.com/products.html): Realtime chat with invite links
 - [XiTorque Sweets](https://xitorque.com/products.html): Shop website with advance booking
-- [Orbit Wings](https://xitorque.com/studio.html): Fast arcade game for the browser
-- [Word War](https://xitorque.com/studio.html): Wordle-style duel for two players
 
 ## Services (custom quote for every project)
-- Websites & landing pages: Fast, mobile-first websites for shops, brands and personal portfolios.
-- Custom apps & PWAs: Installable business tools that run on any phone or PC, even offline.
-- Shopify themes & stores: Store setup, theme customisation and my own general-purpose Shopify theme.
-- AI automation & assistants: Put AI to work: automations, chat assistants and smart tools for repetitive jobs.
-- Game development: Branded browser and Android games, built by Xitorque Studio.
-- Product ads & AI videos: Scroll-stopping product pictures, ad videos and AI cartoon content.
-- Excel, Word & documents: Spreadsheets, documents and presentations that look sharp and work properly.
+- Websites & landing pages: I design and build fast, mobile-first websites for shops, brands and professionals.
+- Custom apps & PWAs: I build installable business apps that run on any phone or PC, even offline.
+- Shopify setup & themes: I set up Shopify stores, customise themes and build my own general-purpose theme.
+- AI automation & assistants: I put AI to work: automations, chat assistants and smart tools for repetitive jobs.
+- Excel, Word & documents: I prepare spreadsheets, documents and presentations that look sharp and work properly.
 
 ## Pages
 - [Home](https://xitorque.com/)
 - [Services](https://xitorque.com/services.html)
 - [Products](https://xitorque.com/products.html)
-- [Studio](https://xitorque.com/studio.html)
 - [About](https://xitorque.com/about.html)
 - [Careers](https://xitorque.com/careers.html)
 - [Contact](https://xitorque.com/contact.html)
