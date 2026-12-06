@@ -3,9 +3,8 @@ const demos={isp:['From bill to receipt',['Monthly bill','Sample customer accoun
 ;
 
 (() => {
- const stage=document.querySelector('.hero-stage'), toggle=stage.querySelector('.motion-toggle'), headline=document.getElementById('hero-title');
+ const stage=document.querySelector('.hero-stage'), headline=document.getElementById('hero-title');
  const media=window.matchMedia('(prefers-reduced-motion: reduce)');
- let allowed=!media.matches;
  let index=0;
  const parts=[...headline.childNodes].flatMap(node=>node.nodeType===3?node.textContent.split(/(\s+)/).filter(Boolean).map(t=>document.createTextNode(t)):[node]);
  headline.replaceChildren(...parts.map(part=>{
@@ -13,13 +12,8 @@ const demos={isp:['From bill to receipt',['Monthly bill','Sample customer accoun
    const wrapper=document.createElement('span');wrapper.className='w';wrapper.style.setProperty('--i',index++);wrapper.append(part);return wrapper;
  }));
  headline.classList.add('split-in');
- function sync(){
-   stage.classList.toggle('motion-off',!allowed);
-   toggle.textContent=allowed?'Pause animation':'Play animation';
- }
- toggle.hidden=false;
- toggle.addEventListener('click',()=>{allowed=!allowed;sync();});
- media.addEventListener('change',(e)=>{allowed=!e.matches;sync();});
+ function sync(){stage.classList.toggle('motion-off',media.matches);}
+ media.addEventListener('change',sync);
  sync();
 })();
 
