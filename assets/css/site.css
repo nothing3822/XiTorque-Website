@@ -110,12 +110,6 @@ p{margin:0 0 1em}
 .hero--page h1{font-size:clamp(2rem,5vw,3.2rem)}
 
 /* Home and service details */
-.home-hero{border-bottom:1px solid var(--border);background:radial-gradient(ellipse at 87% 20%,var(--surface2),transparent 65%),var(--bg)}
-.home-hero__inner{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);align-items:center;gap:clamp(24px,5vw,72px);padding-block:clamp(56px,9vw,122px)}
-.home-hero__copy h1{font-size:clamp(2.75rem,5.4vw,4.4rem);line-height:1.04;letter-spacing:-.045em}
-.home-hero__copy .lead{max-width:47ch}
-.home-hero__visual{overflow:hidden;aspect-ratio:16/9;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg2);box-shadow:var(--shadow)}
-.home-hero__visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:60% center}
 .home-section{padding-block:clamp(42px,6vw,76px)}
 .home-services .home-service{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;min-height:92px;text-decoration:none}
 .home-service h3{margin:0}
@@ -130,7 +124,7 @@ p{margin:0 0 1em}
 .service-detail ul{margin:0;padding-left:1.3em;color:var(--muted)}
 .service-detail li+li{margin-top:.6em}
 main [id]{scroll-margin-top:calc(var(--header-h) + 12px)}
-@media(max-width:720px){.home-hero__inner,.home-proof{grid-template-columns:1fr}.home-hero__visual{aspect-ratio:16/9}.home-hero__copy h1{max-width:15ch}}
+@media(max-width:720px){.home-proof{grid-template-columns:1fr}}
 
 /* hero art (decorative) */
 .art{position:relative;height:380px;max-width:460px;width:100%;margin-inline:auto}
