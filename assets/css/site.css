@@ -351,13 +351,19 @@ body{background-image:radial-gradient(70% 40% at 15% -5%,rgba(124,58,237,.16),tr
 .scan{position:absolute;left:0;right:0;height:140px;top:-140px;background:linear-gradient(180deg,transparent,rgba(34,211,238,.1),transparent);animation:scan 7s linear infinite;pointer-events:none}
 @keyframes scan{to{transform:translateY(1100px)}}
 @media(max-width:800px){
-  .hero--video{min-height:max(560px,calc(100svh - var(--header-h)));padding:clamp(36px,7svh,60px) 0 30px}
+  .hero--video{min-height:max(560px,calc(100svh - var(--header-h)));padding:clamp(34px,5svh,48px) 0 30px}
   .hero__shade{background:linear-gradient(180deg,rgba(7,7,15,.8),rgba(7,7,15,.57) 54%,rgba(7,7,15,.22) 75%,var(--bg) 100%)}
   .hero__video{object-position:79% 50%;opacity:.82}
+  .hero--video .eyebrow{padding:6px 10px;font-size:.75rem;margin-bottom:16px}
+  .hero--video .eyebrow::before{flex:none}
   .hero__highlights{margin-top:28px}
   .hero__highlights a{padding:10px 9px}
   .hero__highlights strong{font-size:1.25rem}
   .hero__highlights span{font-size:.78rem}
+}
+@media(max-width:420px){
+  .hero--video .hero__cta{gap:8px;margin-top:20px}
+  .hero--video .hero__cta .btn{padding-inline:13px;font-size:.88rem}
 }
 
 /* marquee */
