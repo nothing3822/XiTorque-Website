@@ -51,6 +51,15 @@ p{margin:0 0 1em}
 .nav a{padding:8px 13px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.94rem;color:var(--muted);transition:color .2s,background .2s}
 .nav a:hover{color:var(--text);background:var(--surface2)}
 .nav a[aria-current="page"]{color:var(--text);background:var(--surface2)}
+.nav__item{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;border-radius:12px}
+.nav__item--current{background:var(--surface)}
+.nav .nav__item>a{padding-right:4px;background:transparent}
+.nav__toggle{display:grid;place-items:center;width:28px;height:38px;padding:0;background:none;border:0;color:var(--muted);cursor:pointer}
+.nav__toggle span{width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.nav__toggle[aria-expanded="true"] span{transform:translateY(2px) rotate(225deg)}
+.nav__sub{list-style:none;margin:0;padding:8px;border:1px solid var(--border);border-radius:14px;background:var(--bg);min-width:240px;box-shadow:0 16px 32px #0003}
+.nav__sub a{display:block;border-radius:8px;line-height:1.35}
+@media(min-width:941px){.nav__sub{position:absolute;inset:100% auto auto 0;width:max-content;max-width:290px}.nav__item:last-child .nav__sub{left:auto;right:0}}
 .header__actions{display:flex;align-items:center;gap:8px}
 .icon-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--text);display:grid;place-items:center;cursor:pointer;transition:transform .15s,background .2s}
 .icon-btn:hover{background:var(--surface2)}
@@ -61,6 +70,10 @@ p{margin:0 0 1em}
   .nav{position:absolute;left:0;right:0;top:var(--header-h);flex-direction:column;align-items:stretch;gap:2px;padding:12px 16px 18px;background:var(--bg);border-bottom:1px solid var(--border);display:none;margin:0}
   .nav.open{display:flex}
   .nav a{padding:13px 16px;font-size:1.02rem}
+  .nav.open{max-height:calc(100dvh - var(--header-h));overflow:auto}
+  .nav__toggle{width:48px;height:44px}
+  .nav__sub{grid-column:1/-1;border:0;box-shadow:none;min-width:0;padding:0 8px 8px 16px}
+  .nav__sub a{padding:9px 12px}
   .header__row{justify-content:space-between}
   .header__actions{margin-left:auto}
   .header__actions .hire{display:none}
@@ -95,6 +108,29 @@ p{margin:0 0 1em}
 .hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .hero--page{padding:clamp(40px,6vw,72px) 0 clamp(24px,4vw,40px)}
 .hero--page h1{font-size:clamp(2rem,5vw,3.2rem)}
+
+/* Home and service details */
+.home-hero{border-bottom:1px solid var(--border);background:radial-gradient(ellipse at 87% 20%,var(--surface2),transparent 65%),var(--bg)}
+.home-hero__inner{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);align-items:center;gap:clamp(24px,5vw,72px);padding-block:clamp(56px,9vw,122px)}
+.home-hero__copy h1{font-size:clamp(2.75rem,5.4vw,4.4rem);line-height:1.04;letter-spacing:-.045em}
+.home-hero__copy .lead{max-width:47ch}
+.home-hero__visual{overflow:hidden;aspect-ratio:16/9;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg2);box-shadow:var(--shadow)}
+.home-hero__visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:60% center}
+.home-section{padding-block:clamp(42px,6vw,76px)}
+.home-services .home-service{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;min-height:92px;text-decoration:none}
+.home-service h3{margin:0}
+.home-service span{font-size:1.4rem;color:var(--muted)}
+.home-service:hover{border-color:var(--p2)}
+.home-proof{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:clamp(24px,6vw,72px)}
+.home-proof .card .btn{align-self:flex-start}
+.service-hero .container{position:relative}
+.service-hero h1{max-width:23ch}
+.breadcrumbs{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:24px;color:var(--muted);font-size:.9rem}
+.service-detail h2{font-size:1.55rem}
+.service-detail ul{margin:0;padding-left:1.3em;color:var(--muted)}
+.service-detail li+li{margin-top:.6em}
+main [id]{scroll-margin-top:calc(var(--header-h) + 12px)}
+@media(max-width:720px){.home-hero__inner,.home-proof{grid-template-columns:1fr}.home-hero__visual{aspect-ratio:16/9}.home-hero__copy h1{max-width:15ch}}
 
 /* hero art (decorative) */
 .art{position:relative;height:380px;max-width:460px;width:100%;margin-inline:auto}

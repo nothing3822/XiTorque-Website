@@ -2,25 +2,25 @@
 
 > Apps, websites & AI automation for growing businesses from Sukkur, Pakistan. Founded by Muhammad Afaque. Clients worldwide; we work in English and Urdu.
 
-Xitorque Solutions is a founder-led software business. It builds business apps, websites, online store setups and AI automation.
+Xitorque Solutions is a founder-led software business. It builds business apps, websites, online store setups and AI automation, and provides SEO services.
 
 ## Platforms (live)
-- [ISP Suite](https://xitorque.com/products.html): Run an internet service business from your phone
+- [ISP Suite](https://xitorque.com/portfolio.html): Run an internet service business from your phone
   - ISP Manager (For providers): The control room: customers, staff, packages, billing and the full accounts of the business.
   - ISP Staff (For staff): Field staff record payments with receipts, see only their own complaints and area, and keep working offline.
   - My Internet (For customers): Customers see their package, expiry and balance, pay by JazzCash or Easypaisa, and raise complaints.
   - ISP Admin (For companies & dealers): The company's view of every ISP on its network: rates, wallet, credit limits and monthly accounts.
-- [Digital Tijarat](https://xitorque.com/products.html): Put any shop online, with its accounts in order
+- [Digital Tijarat](https://xitorque.com/portfolio.html): Put any shop online, with its accounts in order
   - Digital Tijarat (For shop owners): Accounts, stock and khata in one place, plus a switch to take the shop live.
   - Digital Bazar (For customers): Browse shops in your area, check their timings, then message or order directly.
   - Digital Staff (For staff): Shop owners manage their staff and what each person handles.
   - Digital Rider (For delivery riders): Riders see their deliveries and complete them from the phone.
 
 ## Other products
-- [AI Listing Tool](https://xitorque.com/products.html): A full product listing from one photo
-- [Super Calculator](https://xitorque.com/products.html): One calculator for maths and physics
-- [Nexus Chat](https://xitorque.com/products.html): Realtime chat with invite links
-- [XiTorque Sweets](https://xitorque.com/products.html): Shop website with advance booking
+- [AI Listing Tool](https://xitorque.com/portfolio.html): A full product listing from one photo
+- [Super Calculator](https://xitorque.com/portfolio.html): One calculator for maths and physics
+- [Nexus Chat](https://xitorque.com/portfolio.html): Realtime chat with invite links
+- [XiTorque Sweets](https://xitorque.com/portfolio.html): Shop website with advance booking
 
 ## Services (custom quote for every project)
 - Websites & landing pages: I design and build fast, mobile-first websites for shops, brands and professionals.
@@ -29,10 +29,12 @@ Xitorque Solutions is a founder-led software business. It builds business apps, 
 - AI automation & assistants: I put AI to work: automations, chat assistants and smart tools for repetitive jobs.
 - Excel, Word & documents: I prepare spreadsheets, documents and presentations that look sharp and work properly.
 
+- [Search engine optimization](https://xitorque.com/service-seo-services.html): Technical SEO, on-page improvements, keyword research and Search Console setup.
+
 ## Pages
 - [Home](https://xitorque.com/)
 - [Services](https://xitorque.com/services.html)
-- [Products](https://xitorque.com/products.html)
+- [Portfolio](https://xitorque.com/portfolio.html)
 - [About](https://xitorque.com/about.html)
 - [Careers](https://xitorque.com/careers.html)
 - [Contact](https://xitorque.com/contact.html)
