@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script src="assets/js/theme.js"></script>
-<link rel="stylesheet" href="assets/css/site.css?v=20261206-desktop-hero">
+<link rel="stylesheet" href="assets/css/site.css?v=20261206-project-demos">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Xitorque Solutions","url":"https://xitorque.com/","logo":"https://xitorque.com/assets/img/icon-512.png","image":"https://xitorque.com/assets/img/og.png","description":"Apps, websites & AI automation for growing businesses from Sukkur, Pakistan.","address":{"@type":"PostalAddress","addressLocality":"Sukkur","addressCountry":"PK"},"areaServed":"Worldwide","founder":{"@type":"Person","name":"Muhammad Afaque"},"knowsAbout":["Web development","Progressive web apps","Shopify","E-commerce","AI automation"],"sameAs":["https://www.fiverr.com/m_affaque","https://www.upwork.com/freelancers/~017cead6b401860c2a","https://www.guru.com/freelancers/afaque-m","https://github.com/nothing3822","https://mashoria6.gumroad.com/l/bmqaqy"],"email":"mashoriafaq3822@gmail.com","telephone":"+923402075073"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Xitorque Solutions","url":"https://xitorque.com/","inLanguage":"en","publisher":{"@type":"ProfessionalService","name":"Xitorque Solutions"}}</script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -48,12 +48,12 @@
     <div class="hero__inner hero__inner--video">
       <div>
         <span class="eyebrow">Xitorque Solutions &middot; Sukkur, Pakistan</span>
-        <h1 class="split-in">I build the <span class="grad-text">software</span> that runs your business.</h1>
+        <h1 class="split-in">Custom business apps and <span class="grad-text">websites,</span> built around how you work.</h1>
         <p class="rotor" aria-label="I design, build, automate and launch"><span class="mono">I</span> <span class="rotor__w" aria-hidden="true"><b>design</b><b>build</b><b>automate</b><b>launch</b></span></p>
-        <p class="lead">I’m Muhammad Afaque. I build websites, custom apps and AI automation for businesses.</p>
+        <p class="lead">Put billing, stock and orders in one place, or give customers a website where they can find you and get in touch.</p>
         <div class="hero__cta">
-          <a class="btn btn--primary" href="contact.html">Start a project<span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a>
-          <a class="btn btn--ghost" href="portfolio.html">View portfolio</a>
+          <a class="btn btn--primary" href="#live-demos">See live demos</a>
+          <a class="btn btn--ghost" href="https://wa.me/923402075073?text=Hi%20Xitorque%21%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Discuss on WhatsApp</a>
         </div>
       </div>
     </div>
@@ -62,6 +62,38 @@
       <li><a href="portfolio.html"><strong>8</strong><span>Connected apps</span></a></li>
       <li><a href="services.html"><strong>6</strong><span>Services</span></a></li>
     </ul>
+  </div>
+</section>
+<section class="section home-section" id="live-demos" aria-labelledby="demos-title">
+  <div class="container">
+    <div class="sec-head">
+      <h2 id="demos-title">See what I’ve built</h2>
+      <p>Two live platforms, with 30-second walkthroughs using sample data.</p>
+    </div>
+    <div class="grid grid--2">
+      <article class="card project-demo-card project-demo-card--isp">
+        <figure class="project-shot"><img src="assets/img/demos/isp-manager.webp" alt="ISP Manager dashboard showing collections, balances and the Payment shortcut" width="520" height="1125" loading="lazy" decoding="async"></figure>
+        <div class="project-demo-card__body">
+          <h3>ISP Suite</h3>
+          <p>When bills and field payments are tracked separately, it’s hard to tell who paid and which receipts were sent.</p>
+          <div class="project-demo-card__actions">
+            <button class="btn btn--primary btn--sm demo-open" type="button" data-project-demo="isp-demo" data-demo-title="ISP Suite | Bill to receipt" aria-haspopup="dialog" hidden>Play 30-second demo</button>
+            <a class="btn btn--ghost btn--sm" href="portfolio.html#isp">View ISP Suite</a>
+          </div>
+        </div>
+      </article>
+      <article class="card project-demo-card project-demo-card--tijarat">
+        <figure class="project-shot"><img src="assets/img/demos/tijarat-stock.webp" alt="Digital Tijarat Stock screen showing products, available quantities and retail prices" width="540" height="1099" loading="lazy" decoding="async"></figure>
+        <div class="project-demo-card__body">
+          <h3>Digital Tijarat</h3>
+          <p>When online orders and shop inventory are kept apart, staff can accept orders for items that have already sold.</p>
+          <div class="project-demo-card__actions">
+            <button class="btn btn--primary btn--sm demo-open" type="button" data-project-demo="tijarat-demo" data-demo-title="Digital Tijarat | Stock to order" aria-haspopup="dialog" hidden>Play 30-second demo</button>
+            <a class="btn btn--ghost btn--sm" href="portfolio.html#tijarat">View Digital Tijarat</a>
+          </div>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 <section class="section home-section" id="what-we-do">
@@ -84,6 +116,55 @@
   </div>
 </section>
 </main>
+<template id="isp-demo">
+  <section class="demo-stage">
+    <h3>Open the monthly bill</h3>
+    <p>Find the subscriber and check the outstanding amount before collecting payment.</p>
+    <dl><div><dt>Subscriber</dt><dd>Demo Subscriber</dd></div><div><dt>December bill</dt><dd>Rs 1,800</dd></div><div><dt>Status</dt><dd>Unpaid</dd></div></dl>
+  </section>
+  <section class="demo-stage">
+    <h3>Record and review the payment</h3>
+    <p>Enter the amount collected. The app checks the payment against the bill before it’s saved.</p>
+    <dl><div><dt>Method</dt><dd>Cash</dd></div><div><dt>Payment</dt><dd>Rs 1,800</dd></div><div><dt>Balance after payment</dt><dd>Rs 0</dd></div></dl>
+  </section>
+  <section class="demo-stage">
+    <h3>Share the receipt</h3>
+    <p>Save the payment and open the receipt. Staff can share it on WhatsApp or print a thermal slip.</p>
+    <dl><div><dt>Receipt</dt><dd>DEMO-ISP-001</dd></div><div><dt>Amount received</dt><dd>Rs 1,800</dd></div><div><dt>Bill status</dt><dd>Paid</dd></div></dl>
+  </section>
+</template>
+<template id="tijarat-demo">
+  <section class="demo-stage">
+    <h3>Check stock before selling</h3>
+    <p>Open the shop’s stock list and check the available quantity and selling price.</p>
+    <dl><div><dt>Product</dt><dd>USB-C Cable</dd></div><div><dt>On hand</dt><dd>24 units</dd></div><div><dt>Retail price</dt><dd>Rs 450 each</dd></div></dl>
+  </section>
+  <section class="demo-stage">
+    <h3>Review the incoming order</h3>
+    <p>A customer orders two cables through Digital Bazar. The shop reviews the items before confirming.</p>
+    <dl><div><dt>Customer</dt><dd>Demo Shopper</dd></div><div><dt>Order quantity</dt><dd>2 units</dd></div><div><dt>Subtotal</dt><dd>Rs 900</dd></div></dl>
+  </section>
+  <section class="demo-stage">
+    <h3>Confirm the order and update stock</h3>
+    <p>Once the order is confirmed, the bill is ready and the quantity on hand reflects the sale.</p>
+    <dl><div><dt>Order</dt><dd>DEMO-TIJ-001</dd></div><div><dt>Order status</dt><dd>Confirmed</dd></div><div><dt>Stock remaining</dt><dd>22 units</dd></div></dl>
+  </section>
+</template>
+<dialog class="project-demo-dialog" id="projectDemo" aria-labelledby="projectDemoTitle">
+  <div class="modal">
+    <div class="modal__head">
+      <div><h2 id="projectDemoTitle"></h2><p class="muted">Guided walkthrough with sample data</p></div>
+      <form method="dialog"><button class="icon-btn" type="submit" aria-label="Close demo">×</button></form>
+    </div>
+    <div data-demo-stage aria-live="polite"></div>
+    <div class="demo-timeline"><progress value="0" max="30" aria-label="Demo progress"></progress><span data-demo-time>0 / 30 sec</span></div>
+    <div class="demo-controls">
+      <button class="btn btn--ghost btn--sm" type="button" data-demo-prev>Previous</button>
+      <button class="btn btn--primary btn--sm" type="button" data-demo-toggle>Pause</button>
+      <button class="btn btn--ghost btn--sm" type="button" data-demo-next>Next</button>
+    </div>
+  </div>
+</dialog>
 <footer class="site-footer"><div class="container">
 <div class="footer__grid">
 <div class="footer__brand"><a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="36" height="36"><span>Xitorque</span></a>
@@ -101,6 +182,7 @@
 <div class="actions" data-i="actions"></div></div></dialog>
 <a class="wa-float" href="https://wa.me/923402075073?text=Hi%20Xitorque%21%20I%20found%20you%20on%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><span class="ico " aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg></span></a>
 <script src="assets/js/site.js" defer></script>
+<script src="assets/js/project-demos.js" defer></script>
 <script src="assets/js/fx.js" defer></script>
 <script src="assets/js/zeta.js" defer data-zeta data-endpoint="https://zeta-ai.mashoriafaq3822.workers.dev/"></script>
 </body>
