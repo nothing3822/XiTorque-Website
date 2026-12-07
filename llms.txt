@@ -17,7 +17,7 @@ Xitorque Solutions is a founder-led software business. It builds business apps, 
   - Digital Rider (For delivery riders): Riders see their deliveries and complete them from the phone.
 
 ## Other products
-- [AI Listing Tool](https://xitorque.com/portfolio.html): A full product listing from one photo
+- [AI Listing Tool](https://xitorque.com/portfolio.html#ai-listing-tool): Generates listings from product photos. The public demo is currently unavailable.
 - [Super Calculator](https://xitorque.com/portfolio.html): One calculator for maths and physics
 - [Nexus Chat](https://xitorque.com/portfolio.html): Realtime chat with invite links
 - [XiTorque Sweets](https://xitorque.com/portfolio.html): Shop website with advance booking
